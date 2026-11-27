@@ -4,7 +4,7 @@
 # Includes essential system utilities + Cockpit Full Suite & Navigator
 # ====================================================================
 
-FROM debian:bookworm-slim
+FROM ubuntu:26.04
 
 # Avoid prompts during apt installation
 ENV DEBIAN_FRONTEND=noninteractive

@@ -1,5 +1,5 @@
 ---
-title: Cockpit Container Server Management Dashboard
+title: GATEWAY1 - UBUNTU COCKPIT
 emoji: 🎛️
 colorFrom: blue
 colorTo: indigo
